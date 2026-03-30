@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+time4kids/.next/
+time4kids/out/
+time4kids/.env*.local
+
+# Django
+time4kidsbe/__pycache__/
+time4kidsbe/**/__pycache__/
+time4kidsbe/db.sqlite3
+time4kidsbe/db.sqlite3-journal
+time4kidsbe/media/
+time4kidsbe/.env
+time4kidsbe/venv/
+time4kidsbe/.venv/
+*.pyc
+*.pyo
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs & debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
